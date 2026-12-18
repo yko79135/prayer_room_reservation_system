@@ -69,7 +69,8 @@ const RECURRING_BLOCKS = [
 export const RECURRING_BLOCK_EXCEPTIONS = [
   "2026-09-25", // 2026-09-25 금요기도회 없음
   "2026-12-18", // 2026-12-18 금요기도회 없음
-  "2026-12-25" // 2026-12-25 금요기도회 없음
+  "2026-12-25", // 2026-12-25 금요기도회 없음
+  "2027-01-01" // 2027-01-01 금요기도회 없음
 ];
 
 // Returns the label for a closed slot, or null when the slot is open.
